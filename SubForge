@@ -1,0 +1,24 @@
+subforge/
+│
+├── public/
+│   └── favicon.svg
+│
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── VideoPlayer.jsx
+│   │   ├── SubtitleEditor.jsx
+│   │   └── Timeline.jsx
+│   │
+│   ├── utils/
+│   │   └── subtitles.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── style.css
+│
+├── index.html
+├── package.json
+├── README.md
+├── LICENSE
+└── .gitignore
